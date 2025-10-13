@@ -1,4 +1,4 @@
-# <b>[Flow-Opt: Scalable Centralized Multi-Robot Trajectory Optimization with Flow Matching and Differentiable Optimization]()</b>
+# <b>[Flow-Opt: Scalable Centralized Multi-Robot Trajectory Optimization with Flow Matching and Differentiable Optimization](https://arxiv.org/abs/2510.09204)</b>
 
 Full code and dataset to be released afer paper review
 
