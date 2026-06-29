@@ -1,3 +1,6 @@
-datasets/data/*
-weights/flow/*
-weights/sf/*
+datasets/data/
+weights/
+weights/
+.agents
+.codex
+**__pycache__**

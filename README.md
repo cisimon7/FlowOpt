@@ -1,6 +1,32 @@
-# <b>[Flow-Opt: Scalable Centralized Multi-Robot Trajectory Optimization with Flow Matching and Differentiable Optimization](https://arxiv.org/abs/2510.09204)</b>
+# <b>[Flow-Opt: Scalable Centralized Multi-Robot Trajectory Optimization with Flow Matching and Differentiable Optimization](https://ieeexplore.ieee.org/document/11536043)</b>
 
-Full code and dataset to be released afer paper review
+## <b>Setup</b>
+
+This project was developed with the `jax_env` Conda environment using Python 3.10.18.
+
+```bash
+conda create -n jax_env python=3.10.18
+conda activate jax_env
+pip install -r requirements.txt
+```
+
+## <b>Data and Pretrained Weights</b>
+
+The `datasets/data/` and `weights/` directories are not included in this repository.
+Download the zipped data and weights from:
+
+https://owncloud.ut.ee/owncloud/s/89QeiYzsFkeGDqC
+
+Unzip the archive into the repository root so that the resulting directory structure is:
+
+```text
+FlowOpt/
+|-- datasets/
+|   `-- data/
+`-- weights/
+```
+
+After extraction, the notebooks and test scripts should be able to find the dataset files under `datasets/data/` and the model weights under `weights/`.
 
 
 ## <b>Visualization of Results</b>
