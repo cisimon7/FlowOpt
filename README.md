@@ -2,11 +2,11 @@
 
 ## <b>Setup</b>
 
-This project was developed with the `jax_env` Conda environment using Python 3.10.18.
+This project was developed with Python 3.10.18. You can create a Conda environment with any name; the example below uses `flowopt`.
 
 ```bash
-conda create -n jax_env python=3.10.18
-conda activate jax_env
+conda create -n flowopt python=3.10.18
+conda activate flowopt
 pip install -r requirements.txt
 ```
 
@@ -27,6 +27,15 @@ FlowOpt/
 ```
 
 After extraction, the notebooks and test scripts should be able to find the dataset files under `datasets/data/` and the model weights under `weights/`.
+
+## <b>Generating Trajectories</b>
+
+Once the environment is installed and the data and weights have been extracted, run the notebooks in the `test/` directory to generate trajectories:
+
+- `test/FiT_Agents_jax_16_test.ipynb`: 2D trajectories for 16 agents
+- `test/FiT_Agents_jax_32_test.ipynb`: 2D trajectories for 32 agents
+- `test/FiT_Agents_jax_16_3D_test.ipynb`: 3D trajectories for 16 agents
+- `test/FiT_Agents_jax_32_3D_test.ipynb`: 3D trajectories for 32 agents
 
 
 ## <b>Visualization of Results</b>
